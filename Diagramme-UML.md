@@ -1,1 +1,1 @@
-![UML](https://github.com/DamboisP/steakello/UML-version-paint.png)
+![UML](https://github.com/DamboisP/steakello/blob/master/UML-version-paint.png)
