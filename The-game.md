@@ -1,4 +1,4 @@
-Steakello is based on the famous game Othello. The aim of the game is to "capture" as many of your opponent's chips as possible. Each player has a type of chip (black or white in the example). The game starts with a game board divided into 8 by 8 squares. Each player already has 2 chips on the board. 
+Steakello is based on the famous game Othello. The aim of the game is to own as many of the board's spaces by  "capturing" your opponent's chips. Each player has a type of chip (black or white in the example). The game starts with a game board divided into 8 by 8 squares. Each player already has 2 chips on the board. 
 
 ![Game Start](https://github.com/DamboisP/steakello/blob/master/wiki_image_1.png)
 
