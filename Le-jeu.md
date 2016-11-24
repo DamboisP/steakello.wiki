@@ -12,6 +12,6 @@ Un joueur peut capturer autant de jetons que possible et dans n'importe quelle d
 
 Pendant la partie, chaque joueur place UN jeton à son tour. Chaque joueur doit capturer au moins un jetons adversaire par tour. Si cela n'est pas possible, son tour est passé automatiquement. Le jeu se termine lorsque chaque case du plateau de jeu en pleine. Le gagnant est le joueur en possession du plus de case à la fin du jeu. 
 
-Dans notre version, les jetons sont représentés par des steaks soit crus, soit cuits. 
+Dans notre version, les jetons sont représentés par des steaks soit cuits, soit crus. 
 
 ![steaks](https://github.com/DamboisP/steakello/blob/master/Steaks%20(2).png)
