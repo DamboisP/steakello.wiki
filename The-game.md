@@ -14,4 +14,4 @@ Each player takes a turn placing a single chip on the board. Each play has to ca
 
 In our version of the game, the black and white chips are represented by steaks, either raw or cooked. 
 
-![Steaks](https://github.com/DamboisP/steakello/blob/master/steaks.PNG)
+![Steaks](https://github.com/DamboisP/steakello/blob/master/Steaks%20(2).png)
